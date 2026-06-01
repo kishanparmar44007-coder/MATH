@@ -1,0 +1,101 @@
+record_id,age,age_group,weight,gender,region,smoking_status,exercise_frequency,bmi,blood_pressure,diabetes,hypertension,cholesterol_level,glucose_level
+1,62,36-45,66,Female,North,Smoker,Rarely,19.69,126.75,False,False,162.08,123.08
+2,18,18-25,74,Male,North,Non-Smoker,Weekly,34.07,142.54,False,True,162.8,119.06
+3,21,26-35,79,Female,East,Non-Smoker,Weekly,32.78,113.35,True,False,183.21,175.22
+4,21,36-45,71,Male,North,Non-Smoker,Daily,25.72,154.69,True,False,165.0,162.17
+5,57,18-25,96,Male,East,Non-Smoker,Weekly,23.55,150.36,True,True,189.76,194.06
+6,27,36-45,75,Male,West,Non-Smoker,Weekly,21.96,93.41,True,True,159.92,115.75
+7,37,18-25,66,Male,East,Non-Smoker,Never,28.45,107.75,True,False,159.84,186.68
+8,39,26-35,69,Female,West,Former Smoker,Weekly,18.56,121.23,True,False,278.44,170.1
+9,54,46-60,83,Female,West,Former Smoker,Never,18.27,97.32,False,True,174.32,116.47
+10,41,36-45,90,Female,North,Non-Smoker,Rarely,25.29,114.39,False,False,233.95,150.82
+11,24,36-45,82,Male,South,Non-Smoker,Daily,19.16,141.81,True,True,266.02,107.51
+12,42,26-35,86,Female,South,Non-Smoker,Weekly,22.28,137.64,True,True,218.46,183.67
+13,42,18-25,56,Male,South,Former Smoker,Weekly,21.76,133.57,True,True,173.01,84.62
+14,30,46-60,71,Male,North,Smoker,Never,22.3,139.74,True,False,179.94,97.62
+15,19,26-35,81,Female,North,Smoker,Never,20.23,104.34,False,False,214.95,93.79
+16,56,26-35,63,Female,West,Smoker,Daily,18.2,113.92,False,False,229.24,122.39
+17,57,46-60,57,Female,West,Non-Smoker,Weekly,19.96,137.34,True,False,202.42,166.88
+18,41,18-25,74,Male,South,Smoker,Rarely,28.51,151.55,True,False,267.22,138.5
+19,64,36-45,65,Female,West,Non-Smoker,Daily,34.56,128.06,False,True,262.65,133.4
+20,42,36-45,91,Female,North,Smoker,Weekly,34.84,109.79,True,False,289.08,70.07
+21,35,46-60,68,Male,West,Former Smoker,Rarely,24.95,92.12,False,True,154.34,125.3
+22,55,36-45,90,Female,North,Former Smoker,Weekly,20.77,139.72,False,True,284.35,78.26
+23,43,46-60,65,Male,South,Non-Smoker,Rarely,28.86,90.55,True,False,208.89,97.07
+24,31,46-60,61,Female,East,Smoker,Weekly,26.34,116.09,True,True,281.76,191.21
+25,26,46-60,88,Female,East,Smoker,Never,34.82,127.14,False,False,253.62,98.0
+26,27,36-45,97,Male,North,Smoker,Rarely,19.11,154.55,False,True,298.1,181.58
+27,38,26-35,79,Male,East,Smoker,Never,31.31,96.26,True,True,263.89,174.38
+28,34,36-45,51,Female,South,Smoker,Weekly,22.9,118.42,False,True,204.68,90.69
+29,23,36-45,81,Female,West,Former Smoker,Rarely,22.1,91.7,True,False,225.16,148.74
+30,33,46-60,94,Male,West,Non-Smoker,Never,29.26,113.98,True,False,206.46,85.04
+31,18,36-45,74,Female,West,Smoker,Rarely,22.18,133.56,False,False,204.74,164.63
+32,36,46-60,74,Female,South,Former Smoker,Rarely,29.32,109.53,False,False,189.14,152.87
+33,53,46-60,53,Female,East,Smoker,Rarely,26.79,104.68,True,True,224.4,175.55
+34,42,36-45,68,Female,South,Former Smoker,Daily,25.21,98.1,True,False,252.26,132.32
+35,47,36-45,97,Female,East,Non-Smoker,Never,27.43,130.4,False,False,191.6,188.93
+36,37,46-60,53,Female,West,Smoker,Rarely,22.88,138.67,True,True,228.66,76.42
+37,37,18-25,92,Male,East,Smoker,Rarely,30.01,137.04,True,True,167.61,108.08
+38,32,26-35,62,Male,South,Former Smoker,Never,25.05,156.42,True,False,173.98,162.96
+39,57,36-45,88,Female,East,Non-Smoker,Rarely,24.13,90.19,False,True,157.02,124.35
+40,50,46-60,85,Male,West,Former Smoker,Rarely,32.09,135.3,False,False,295.61,92.48
+41,19,36-45,72,Female,West,Former Smoker,Daily,33.72,132.03,False,True,150.58,83.94
+42,27,26-35,55,Male,North,Non-Smoker,Weekly,18.78,131.21,True,False,176.79,176.25
+43,50,36-45,73,Male,North,Smoker,Daily,21.95,157.39,False,True,241.93,131.51
+44,49,26-35,93,Female,East,Smoker,Never,23.92,91.18,False,False,162.21,184.7
+45,28,18-25,82,Female,South,Former Smoker,Rarely,31.85,138.75,True,True,282.28,165.33
+46,41,36-45,61,Female,West,Non-Smoker,Daily,34.75,146.96,True,False,257.94,123.26
+47,53,36-45,90,Female,South,Non-Smoker,Daily,34.47,125.69,False,False,294.96,118.56
+48,29,46-60,70,Female,East,Smoker,Rarely,33.38,113.38,False,False,226.15,137.03
+49,46,18-25,60,Male,East,Smoker,Never,23.04,145.36,False,False,195.06,185.58
+50,52,46-60,93,Female,South,Former Smoker,Weekly,34.86,96.81,False,False,232.43,165.85
+51,18,36-45,87,Female,North,Smoker,Never,22.24,120.94,True,False,289.62,70.67
+52,18,46-60,78,Female,East,Non-Smoker,Rarely,19.8,126.4,False,True,228.11,160.24
+53,54,18-25,97,Male,West,Former Smoker,Rarely,34.17,138.58,False,False,190.08,189.54
+54,23,18-25,90,Male,North,Former Smoker,Weekly,21.97,96.36,True,True,281.61,162.36
+55,56,36-45,52,Female,East,Non-Smoker,Weekly,29.73,105.94,True,False,205.79,93.01
+56,58,18-25,77,Female,North,Smoker,Rarely,18.99,118.72,False,True,150.21,132.86
+57,35,36-45,69,Male,West,Smoker,Never,30.42,133.63,False,False,187.15,88.24
+58,33,46-60,75,Female,East,Non-Smoker,Weekly,32.99,152.09,False,True,197.74,116.67
+59,22,36-45,73,Female,South,Smoker,Rarely,22.63,133.32,False,False,278.82,191.83
+60,59,36-45,96,Female,East,Smoker,Weekly,24.44,99.34,False,True,218.78,190.03
+61,60,46-60,70,Male,South,Former Smoker,Never,24.36,158.64,True,False,216.69,106.77
+62,49,18-25,79,Male,North,Smoker,Rarely,30.73,151.03,True,True,200.42,114.15
+63,19,18-25,53,Male,South,Smoker,Never,22.04,125.19,False,True,282.1,148.03
+64,19,18-25,85,Female,South,Non-Smoker,Daily,20.92,154.56,True,True,291.75,195.22
+65,57,26-35,89,Male,East,Non-Smoker,Weekly,25.64,127.9,False,False,298.78,89.21
+66,59,36-45,59,Male,East,Non-Smoker,Weekly,23.18,154.63,True,True,206.51,103.4
+67,53,18-25,59,Male,West,Non-Smoker,Rarely,32.27,148.09,False,False,294.92,183.56
+68,56,26-35,91,Male,North,Non-Smoker,Rarely,22.04,157.78,False,False,268.78,133.95
+69,29,36-45,73,Male,South,Non-Smoker,Daily,26.54,154.38,True,False,251.35,186.86
+70,64,46-60,53,Male,North,Former Smoker,Rarely,34.02,92.52,False,False,186.73,94.12
+71,36,36-45,96,Female,West,Smoker,Weekly,28.78,102.23,False,True,182.47,139.25
+72,45,36-45,76,Female,North,Former Smoker,Never,32.74,117.24,False,False,174.91,112.42
+73,18,46-60,94,Female,North,Smoker,Rarely,33.98,156.65,False,True,288.41,111.15
+74,32,26-35,53,Male,East,Non-Smoker,Daily,30.76,111.0,False,False,194.11,128.09
+75,53,18-25,81,Male,North,Smoker,Never,29.89,101.23,False,True,217.96,126.3
+76,30,18-25,59,Female,West,Former Smoker,Weekly,34.46,152.04,True,False,224.09,116.46
+77,60,18-25,60,Female,South,Smoker,Rarely,34.9,121.25,True,False,266.73,188.95
+78,38,46-60,77,Female,North,Smoker,Daily,25.68,153.55,False,True,276.64,165.13
+79,29,46-60,95,Male,West,Non-Smoker,Rarely,19.2,101.22,False,False,170.86,164.58
+80,22,18-25,57,Female,East,Former Smoker,Weekly,22.98,136.28,True,False,214.04,107.69
+81,24,36-45,89,Male,South,Non-Smoker,Rarely,20.59,120.82,True,False,276.43,145.1
+82,22,36-45,71,Female,West,Non-Smoker,Weekly,25.1,95.35,True,False,272.7,171.29
+83,21,18-25,83,Male,North,Non-Smoker,Daily,20.23,138.75,True,False,165.36,173.43
+84,30,18-25,94,Female,South,Smoker,Daily,28.27,107.32,False,False,173.46,114.79
+85,54,46-60,84,Female,East,Smoker,Weekly,24.51,92.77,False,False,195.63,170.21
+86,58,18-25,84,Female,North,Former Smoker,Daily,33.22,94.2,True,False,161.3,165.67
+87,32,26-35,74,Male,North,Smoker,Rarely,34.45,94.28,True,True,213.7,88.4
+88,33,36-45,83,Female,North,Smoker,Daily,27.3,153.54,True,False,166.14,182.57
+89,38,18-25,55,Male,East,Former Smoker,Never,22.67,141.79,True,True,235.23,127.37
+90,53,18-25,90,Male,South,Non-Smoker,Weekly,28.07,152.86,False,False,186.98,133.23
+91,41,46-60,86,Female,West,Former Smoker,Rarely,33.24,137.08,True,True,239.46,128.29
+92,33,26-35,50,Male,North,Former Smoker,Daily,24.91,127.03,True,True,167.63,143.82
+93,31,46-60,61,Female,North,Smoker,Rarely,27.39,111.31,True,True,296.38,150.75
+94,39,18-25,84,Male,North,Former Smoker,Never,22.62,159.86,False,False,289.88,134.76
+95,23,36-45,55,Male,North,Former Smoker,Daily,25.74,115.35,False,False,208.77,182.68
+96,59,26-35,66,Female,South,Smoker,Daily,24.83,122.95,False,True,186.33,151.61
+97,53,26-35,58,Male,West,Former Smoker,Weekly,22.22,116.48,True,False,187.56,122.19
+98,18,26-35,51,Male,East,Non-Smoker,Daily,26.6,158.57,False,False,222.51,124.17
+99,49,46-60,67,Male,East,Smoker,Weekly,23.28,102.23,False,True,156.0,175.41
+100,23,18-25,98,Male,South,Non-Smoker,Daily,24.34,112.96,True,False,245.96,115.26
