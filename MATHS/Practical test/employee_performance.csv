@@ -1,0 +1,6 @@
+Employee_ID,Department,Salary,Performance_Score,Promoted
+1,HR,35000,78,No
+2,IT,50000,92,Yes
+3,Sales,42000,85,Yes
+4,Finance,48000,88,Yes
+5,Marketing,39000,80,No
